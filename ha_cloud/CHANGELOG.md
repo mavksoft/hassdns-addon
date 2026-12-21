@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2
+
+- Se retira el envío de avisos de 404 a la telemetría central: desde la instancia de Home Assistant nunca se aceptaban y llevaba una clave en el código.
+
 ## 1.6.1
 - «Volver a Home Assistant»: tras guardar vuelve a la ficha del add-on derivando el slug real de la ruta de HA (antes se quedaba en el panel con history.back). Fallback a history.back si no se puede.
 
